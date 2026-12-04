@@ -1,0 +1,384 @@
+export const profile = {
+  name: "Wanyoike Mark Edwards",
+  shortName: "Wanyoike Mark",
+  headline: "AI, Automation & ICT Systems",
+  tagline:
+    "Software engineer and ICT systems professional building automation, LLM tools and reliable infrastructure, in that order or all at once.",
+  location: "Nairobi, Kenya",
+  phone: "+254 797 087 094",
+  phoneHref: "tel:+254797087094",
+  whatsapp: "https://wa.me/254797087094",
+  email: "Markeddy254@gmail.com",
+  linkedin: "https://linkedin.com/in/wanyoike-mark-9a5474171",
+  linkedinLabel: "linkedin.com/in/wanyoike-mark",
+  github: "https://github.com/MarkEddy001",
+  githubLabel: "github.com/MarkEddy001",
+  cvAi: "/cv/Wanyoike-Mark-AI-Engineer-CV.pdf",
+  cvIct: "/cv/Wanyoike-Mark-ICT-Support-CV.pdf",
+};
+
+export type Project = {
+  id: string;
+  title: string;
+  label: string;
+  tile: string;
+  tileVariant: "teal" | "slate" | "light";
+  summary: string;
+  stack: string[];
+  href?: string;
+  hrefLabel?: string;
+};
+
+export const projects: Project[] = [
+  {
+    id: "afya",
+    title: "Afya — Health Information System",
+    label: "Apr 2025 – May 2025",
+    tile: "Afya",
+    tileVariant: "teal",
+    summary:
+      "An end-to-end platform for healthcare providers to register clients, manage program enrollment and track records, with an API layer that exposes client profiles to external systems.",
+    stack: ["React", "Tailwind CSS", "React Query", "React Router v6", "Radix UI"],
+    href: "https://afya-health-connect.lovable.app",
+    hrefLabel: "afya-health-connect.lovable.app",
+  },
+  {
+    id: "auth",
+    title: "Secure Authentication System",
+    label: "Full-stack · Security · LLM",
+    tile: "Auth + LLM",
+    tileVariant: "slate",
+    summary:
+      "Production-style registration, login and password reset on industry-standard security practices, plus an LLM-powered assistant that explains the API endpoints to developers.",
+    stack: ["REST APIs", "LLM API", "Security"],
+  },
+  {
+    id: "dex",
+    title: "Dex — Web3 Decentralized Exchange",
+    label: "Web3 · System design",
+    tile: "DEX",
+    tileVariant: "light",
+    summary:
+      "A full-stack ERC-20 token swap application, delivered independently from system design and API integration through to a deployed working prototype.",
+    stack: ["ERC-20", "Full-stack", "Deployment"],
+  },
+];
+
+export const capabilities = [
+  {
+    title: ["AI & automation", "engineering"],
+    body: "Prompt engineering, LLM API integration, RAG pipelines and AI agents. Workflow automation with Zapier and Make, built on process and systems thinking that turns operational pain points into working software.",
+  },
+  {
+    title: ["Full-stack", "software"],
+    body: "Python and JavaScript/TypeScript across FastAPI, Flask, Node.js, React, MERN, Streamlit and Gradio. SQL databases, Git and CI/CD, Docker, and cloud deployment on AWS and Vercel.",
+  },
+  {
+    title: ["Infrastructure &", "disaster recovery"],
+    body: "Switch and router configuration, DHCP/DNS, Active Directory and domain controllers, Hyper-V and Kubernetes, with hands-on exposure from NSSF's Mombasa regional backup data centre project.",
+  },
+  {
+    title: ["Enterprise", "systems"],
+    body: "SAP implementation and module integration, ERP/CRM rollouts, REST APIs and Postman, enterprise application support, data validation and reconciliation across high-volume records.",
+  },
+  {
+    title: ["Security &", "compliance"],
+    body: "Cybersecurity fundamentals (Cisco), threat assessment and network configuration updates (Mastercard programme), and compliance reviews against governance, data-protection and regulatory frameworks.",
+  },
+  {
+    title: ["End-user support", "& training"],
+    body: "Hardware, operating system and software installation for 100+ users. Troubleshooting login and connectivity issues, training staff on new systems, and writing the documentation that keeps them self-sufficient.",
+  },
+];
+
+export type ImpactRow = {
+  label: string;
+  sub: string;
+  result: string;
+  resultNote?: string;
+  org: string;
+  period: string;
+  stack: string;
+};
+
+export const impact: ImpactRow[] = [
+  {
+    label: "Client registrations",
+    sub: "Managed & reconciled",
+    result: "3,000+",
+    org: "NSSF",
+    period: "2025 – 2026",
+    stack: "Registration systems",
+  },
+  {
+    label: "Users kept operational",
+    sub: "End-user computing",
+    result: "100+",
+    org: "CMC Motors",
+    period: "2021 – 2022",
+    stack: "OS · ERP · CRM",
+  },
+  {
+    label: "Team productivity",
+    sub: "SAP module integration",
+    result: "+20%",
+    org: "P.J Dave Flowers",
+    period: "2022",
+    stack: "SAP",
+  },
+  {
+    label: "Backup data centre",
+    sub: "Disaster recovery",
+    result: "1",
+    resultNote: "regional site",
+    org: "NSSF",
+    period: "2025 – 2026",
+    stack: "AD · DNS · Hyper-V · K8s",
+  },
+  {
+    label: "Shipped projects",
+    sub: "Full-stack & Web3",
+    result: "3",
+    org: "Independent",
+    period: "2024 – 2025",
+    stack: "React · LLM · ERC-20",
+  },
+  {
+    label: "Certifications",
+    sub: "Security & engineering",
+    result: "3",
+    org: "Cisco · Mastercard · Accenture",
+    period: "—",
+    stack: "Cyber · SDLC",
+  },
+  {
+    label: "Diplomas",
+    sub: "Software & ICT",
+    result: "2",
+    org: "ALX Africa · IAT",
+    period: "2021, 2024",
+    stack: "Full-stack · ICT Mgmt",
+  },
+];
+
+export type TimelineItem = {
+  id: string;
+  kind: "work" | "learning";
+  role: string;
+  short: string;
+  org: string;
+  start: number; // decimal year
+  end: number;
+  startLabel: string;
+  endLabel: string;
+  duration: string;
+  current?: boolean;
+};
+
+const ym = (y: number, m: number) => y + (m - 1) / 12;
+
+export const timeline: TimelineItem[] = [
+  {
+    id: "iat",
+    kind: "learning",
+    role: "Diploma in ICT Management",
+    short: "Diploma · IAT",
+    org: "Institute of Advanced Technology",
+    start: ym(2021, 12),
+    end: ym(2021, 12),
+    startLabel: "—",
+    endLabel: "Dec 2021",
+    duration: "Graduated",
+  },
+  {
+    id: "cmc",
+    kind: "work",
+    role: "IT Support Technician",
+    short: "CMC Motors",
+    org: "CMC Motors Ltd",
+    start: ym(2021, 11),
+    end: ym(2022, 5),
+    startLabel: "Nov 2021",
+    endLabel: "May 2022",
+    duration: "7 mo",
+  },
+  {
+    id: "pjd",
+    kind: "work",
+    role: "ICT / SAP Assistant",
+    short: "P.J Dave Flowers",
+    org: "P.J Dave Flowers Ltd",
+    start: ym(2022, 9),
+    end: ym(2022, 12),
+    startLabel: "Sep 2022",
+    endLabel: "Dec 2022",
+    duration: "4 mo",
+  },
+  {
+    id: "alx",
+    kind: "learning",
+    role: "Diploma in Full-Stack Software Engineering",
+    short: "Diploma · ALX",
+    org: "ALX Africa",
+    start: ym(2024, 9),
+    end: ym(2024, 9),
+    startLabel: "—",
+    endLabel: "Sep 2024",
+    duration: "Graduated",
+  },
+  {
+    id: "afya",
+    kind: "learning",
+    role: "Afya — Health Information System",
+    short: "Afya project",
+    org: "Independent build",
+    start: ym(2025, 4),
+    end: ym(2025, 5),
+    startLabel: "Apr 2025",
+    endLabel: "May 2025",
+    duration: "2 mo",
+  },
+  {
+    id: "nssf",
+    kind: "work",
+    role: "IT Support Technician & Compliance Officer",
+    short: "NSSF",
+    org: "National Social Security Fund",
+    start: ym(2025, 7),
+    end: ym(2026, 7),
+    startLabel: "Jul 2025",
+    endLabel: "Jul 2026",
+    duration: "1 yr 1 mo",
+  },
+  {
+    id: "freelance",
+    kind: "work",
+    role: "Freelance Technology Services",
+    short: "Freelance",
+    org: "Self-employed (online)",
+    start: ym(2026, 8),
+    end: ym(2026, 12),
+    startLabel: "2026",
+    endLabel: "Present",
+    duration: "Ongoing",
+    current: true,
+  },
+];
+
+export type Role = {
+  id: string;
+  title: string;
+  org: string;
+  place: string;
+  period: string;
+  bullets: string[];
+};
+
+export const experience: Role[] = [
+  {
+    id: "freelance",
+    title: "Freelance Technology Services",
+    org: "Self-employed",
+    place: "Online",
+    period: "2026 – Present",
+    bullets: ["Working independently online on technology freelance assignments."],
+  },
+  {
+    id: "nssf",
+    title: "IT Support Technician & Compliance Officer (Intern)",
+    org: "National Social Security Fund (NSSF)",
+    place: "Ukunda, Diani, Kwale",
+    period: "Jul 2025 – Jul 2026",
+    bullets: [
+      "Conducted compliance reviews supporting adherence to corporate governance, data-protection and regulatory frameworks.",
+      "Took part in the Mombasa regional backup data centre project: DHCP/DNS, Active Directory and domain controllers, Hyper-V and Kubernetes for disaster recovery.",
+      "Applied network optimization practices to keep the backup site and NSSF Head Office reliably connected.",
+      "Managed and reconciled over 3,000 client registration records.",
+      "Analyzed departmental workflows to find automation opportunities and streamlined processes across departments.",
+    ],
+  },
+  {
+    id: "pjd",
+    title: "ICT / SAP Assistant",
+    org: "P.J Dave Flowers Ltd",
+    place: "Kenya",
+    period: "Sep 2022 – Dec 2022",
+    bullets: [
+      "Supported SAP implementation by integrating modules across the organization, improving team productivity by 20%.",
+      "Delivered SAP training and documentation, improving system utilization and user proficiency.",
+      "Reduced downtime through technical troubleshooting and proactive monitoring.",
+    ],
+  },
+  {
+    id: "cmc",
+    title: "IT Support Technician",
+    org: "CMC Motors Ltd",
+    place: "Nairobi",
+    period: "Nov 2021 – May 2022",
+    bullets: [
+      "Installed operating systems and company software, keeping systems operational for over 100 users.",
+      "Configured switches and routers and resolved user login conflicts to keep the network reliable.",
+      "Managed installation of ERP and CRM systems and trained users on hardware and software.",
+    ],
+  },
+];
+
+export const education = [
+  {
+    title: "Diploma in Full-Stack Software Engineering",
+    org: "ALX Africa",
+    date: "Sep 2024",
+    detail: "Backend & databases, security & quality, testing & debugging",
+  },
+  {
+    title: "Diploma in ICT Management (DICTM)",
+    org: "Institute of Advanced Technology (IAT)",
+    date: "Dec 2021",
+    detail:
+      "Networking, IT support, systems analysis, database management, system administration",
+  },
+];
+
+export const certifications = [
+  {
+    title: "Cybersecurity",
+    org: "Cisco",
+    detail: "Cybersecurity fundamentals",
+  },
+  {
+    title: "Cybersecurity Virtual Experience Program",
+    org: "Mastercard (Forage)",
+    detail:
+      "Conducted threat assessments and updated network configurations, reducing unauthorized-access risk.",
+  },
+  {
+    title: "Developer & Technology Job Simulation",
+    org: "Accenture (Forage)",
+    detail:
+      "Applied SDLC/DevOps and Agile vs. Waterfall practices to improve team adaptability.",
+  },
+];
+
+export const referees = [
+  {
+    name: "Rose Nganda",
+    role: "Branch Manager, NSSF Ukunda Branch",
+  },
+  {
+    name: "Brian Omugada",
+    role: "System Administrator, NSSF",
+  },
+  {
+    name: "Anthony Nthiwa",
+    role: "I.T. Infrastructure Manager, CMC Motors Group",
+  },
+];
+
+export const interests = [
+  "AI-for-Good",
+  "Digital Public Infrastructure",
+  "Agriculture Technology",
+  "Data Systems",
+  "Human-Centered Technology",
+  "Social Impact Tools",
+];
