@@ -3,6 +3,7 @@ import "./globals.css";
 import ClientBody from "./ClientBody";
 import Script from "next/script";
 import { ThemeProvider } from "@/components/theme";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 export const metadata: Metadata = {
   title: "Wanyoike Mark Edwards — AI, Automation & ICT Systems",
@@ -62,6 +63,7 @@ export default function RootLayout({
         <ThemeProvider>
           <ClientBody>{children}</ClientBody>
         </ThemeProvider>
+        <SpeedInsights />
       </body>
     </html>
   );
