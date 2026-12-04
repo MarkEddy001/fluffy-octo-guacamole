@@ -8,15 +8,15 @@
 
 ## Tasks
 - [x] Scrape site, extract fonts, copy CVs to /public/cv
-- [ ] Globals/theme tokens + fonts + theme provider (system/light/dark)
-- [ ] Announcement bar + navbar (hover dropdowns, mobile menu)
-- [ ] Hero + animated packet-routing node graph
-- [ ] "Announcements" -> Featured projects cards
-- [ ] "Built for" -> Capabilities rows
-- [ ] Text sections (About / Foundation)
-- [ ] Benchmarks table -> Impact table w/ highlighted column
-- [ ] Chart w/ tabs -> Career timeline chart + summary row
-- [ ] "Available everywhere" -> 4 cards with UI mocks (prompt, terminal, phone, slack)
-- [ ] FAQ accordion
-- [ ] Big CTA + footer w/ theme switcher
-- [ ] Responsive check, lint, version
+- [x] Globals/theme tokens + fonts + theme provider (system/light/dark)
+- [x] Announcement bar + navbar (hover dropdowns, mobile menu)
+- [x] Hero + animated packet-routing node graph
+- [x] "Announcements" -> Featured projects cards
+- [x] "Built for" -> Capabilities rows
+- [x] Text sections (About / Foundation)
+- [x] Benchmarks table -> Impact table w/ highlighted column
+- [x] Chart w/ tabs -> Career timeline chart + summary row
+- [x] "Available everywhere" -> 4 cards with UI mocks (prompt, terminal, phone, slack)
+- [x] FAQ accordion
+- [x] Big CTA + footer w/ theme switcher
+- [ ] Run production build, lint, and responsive browser QA (pending execution)
