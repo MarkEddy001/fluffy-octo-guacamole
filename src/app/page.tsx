@@ -2,10 +2,8 @@
 
 import { useMemo, useState } from "react";
 import {
-  ArrowDownRight, ArrowRight, ArrowUpRight, Bot, Braces, Check,
-  ChevronDown, Code2, Database, Download, Github, Globe2, GraduationCap,
-  Layers3, Mail, MapPin, Menu, Network, Phone, Send, ShieldCheck,
-  Sparkles, Terminal, Workflow, X,
+  ArrowUpRight, Bot, Braces, Check, Code2, Database, Download, Github,
+  Globe2, GraduationCap, Mail, MapPin, Network, ShieldCheck, Terminal,
 } from "lucide-react";
 import { profile, projects, capabilities, impact, timeline, experience, education, certifications, interests } from "@/lib/data";
 import { AnnouncementBar } from "@/components/site/AnnouncementBar";
@@ -92,7 +90,6 @@ function SectionHeading({ eyebrow, title, description }: { eyebrow: string; titl
 export default function Home() {
   const [timelineFilter, setTimelineFilter] = useState<"all" | "work" | "learning">("all");
   const [activeTimeline, setActiveTimeline] = useState("nssf");
-  const [mobileOpen, setMobileOpen] = useState(false);
   const filteredTimeline = useMemo(() => timeline.filter((item) => timelineFilter === "all" || item.kind === timelineFilter), [timelineFilter]);
   const selectedTimeline = timeline.find((item) => item.id === activeTimeline) ?? timeline[0];
 
@@ -247,10 +244,10 @@ export default function Home() {
           </div>
           <div className="mt-9 grid gap-3 border-t border-line pt-6 sm:grid-cols-2">
             <a href={"mailto:"+profile.email} className="contact-link"><Mail size={15}/> {profile.email}<ArrowUpRight size={13}/></a>
-            <a href={profile.phoneHref} className="contact-link"><Phone size={15}/> {profile.phone}<ArrowUpRight size={13}/></a>
             <a href={profile.linkedin} target="_blank" rel="noreferrer" className="contact-link"><Globe2 size={15}/> LinkedIn<ArrowUpRight size={13}/></a>
             <a href={profile.github} target="_blank" rel="noreferrer" className="contact-link"><Github size={15}/> GitHub<ArrowUpRight size={13}/></a>
-            <a href={profile.whatsapp} target="_blank" rel="noreferrer" className="contact-link"><Send size={15}/> WhatsApp<ArrowUpRight size={13}/></a>
+            <a href={profile.cvAi} download className="contact-link"><Download size={15}/> AI & Software CV<ArrowUpRight size={13}/></a>
+            <a href={profile.cvIct} download className="contact-link"><Download size={15}/> ICT Support CV<ArrowUpRight size={13}/></a>
             <div className="contact-link"><MapPin size={15}/> {profile.location}</div>
           </div>
         </div>
